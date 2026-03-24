@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BookVault</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-black text-white fixed-top">
+      <div class="container">
+        <a class="navbar-brand text-white fw-bold" href="index.html"
+          >BookVault</a
+        >
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a
+                class="nav-link active text-white"
+                aria-current="page"
+                href="dashboard.html"
+                >Dashboard</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link text-white" href="login.html">Logout</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- 📖 BOOK TABLE -->
+    <div class="container mt-5 pt-5 mb-5">
+      <h2 class="text-center mb-4">Available Books</h2>
+
+      <table class="table table-bordered table-striped shadow">
+        <thead class="table-dark">
+          <tr>
+            <th>ID</th>
+            <th>Title</th>
+            <th>Author</th>
+            <th>Quantity</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>In Cold Blood</td>
+            <td>Truman Capote</td>
+            <td>10</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>The Lovely Bones</td>
+            <td>Alice Sebold</td>
+            <td>5</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>To Kill a Mockingbird</td>
+            <td>Harper Lee</td>
+            <td>8</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td>1984</td>
+            <td>George Orwell</td>
+            <td>12</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td>The Great Gatsby</td>
+            <td>F. Scott Fitzgerald</td>
+            <td>7</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>6</td>
+            <td>Moby Dick</td>
+            <td>Herman Melville</td>
+            <td>6</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>Pride and Prejudice</td>
+            <td>Jane Austen</td>
+            <td>9</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>8</td>
+            <td>The Catcher in the Rye</td>
+            <td>J.D. Salinger</td>
+            <td>4</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>9</td>
+            <td>Brave New World</td>
+            <td>Aldous Huxley</td>
+            <td>11</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>10</td>
+            <td>The Hobbit</td>
+            <td>J.R.R. Tolkien</td>
+            <td>15</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>11</td>
+            <td>Harry Potter</td>
+            <td>J.K. Rowling</td>
+            <td>20</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>12</td>
+            <td>The Alchemist</td>
+            <td>Paulo Coelho</td>
+            <td>13</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>13</td>
+            <td>The Da Vinci Code</td>
+            <td>Dan Brown</td>
+            <td>10</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>14</td>
+            <td>Angels & Demons</td>
+            <td>Dan Brown</td>
+            <td>8</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>15</td>
+            <td>The Shining</td>
+            <td>Stephen King</td>
+            <td>6</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>16</td>
+            <td>It</td>
+            <td>Stephen King</td>
+            <td>5</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>17</td>
+            <td>War and Peace</td>
+            <td>Leo Tolstoy</td>
+            <td>3</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>18</td>
+            <td>The Kite Runner</td>
+            <td>Khaled Hosseini</td>
+            <td>9</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>19</td>
+            <td>Life of Pi</td>
+            <td>Yann Martel</td>
+            <td>7</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+          <tr>
+            <td>20</td>
+            <td>The Book Thief</td>
+            <td>Markus Zusak</td>
+            <td>6</td>
+            <td><button class="btn btn-danger btn-sm">Delete</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
